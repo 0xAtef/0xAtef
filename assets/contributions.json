@@ -1,43 +1,8 @@
 {
   "user": "0xAtef",
   "source": "https://github.com/users/0xAtef/contributions",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "days": [
-    {
-      "date": "2025-11-24",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-01",
       "count": 0,
@@ -1825,7 +1790,42 @@
     },
     {
       "date": "2026-11-23",
-      "count": 21,
+      "count": 32,
+      "level": 1
+    },
+    {
+      "date": "2026-11-24",
+      "count": 15,
+      "level": 1
+    },
+    {
+      "date": "2026-11-25",
+      "count": 16,
+      "level": 1
+    },
+    {
+      "date": "2026-11-26",
+      "count": 26,
+      "level": 1
+    },
+    {
+      "date": "2026-11-27",
+      "count": 85,
+      "level": 2
+    },
+    {
+      "date": "2026-11-28",
+      "count": 30,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
+      "count": 14,
+      "level": 1
+    },
+    {
+      "date": "2026-11-30",
+      "count": 28,
       "level": 1
     }
   ]
