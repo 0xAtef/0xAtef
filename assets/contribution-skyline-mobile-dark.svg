@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="406" viewBox="0 0 480 406" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="344" viewBox="0 0 480 344" role="img" aria-labelledby="title desc">
 <title id="title">0xAtef contribution skyline</title><desc id="desc">3976 contributions. 181 active days. Longest streak 51 days. Snapshot 2026-12-05.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-variant-numeric:tabular-nums}</style>
-<rect x=".5" y=".5" width="479" height="405" rx="14" fill="#0a0a0b" stroke="#27272a"/>
+<rect x=".5" y=".5" width="479" height="343" rx="14" fill="#0a0a0b" stroke="#27272a"/>
 <text x="24" y="29" font-size="16" fill="#e6e6e6" >Contribution skyline</text>
 <text x="456" y="29" font-size="14" fill="#9a9a9f" text-anchor="end">@0xAtef</text>
 <text x="24" y="78" font-size="40" fill="#ff6b66" font-weight="650">3,976</text>
@@ -742,7 +742,4 @@
 <polygon points="900,354.1 907,349.8 920.5,352.7 913.5,357" fill="#5a1614"/>
 </g>
 <text x="24" y="319" font-size="13" fill="#9a9a9f" >2025-12-06</text>
-<text x="456" y="319" font-size="13" fill="#9a9a9f" text-anchor="end">2026-12-05</text>
-<path d="M24 336H456" stroke="#27272a"/>
-<text x="24" y="363" font-size="14" fill="#9a9a9f" >Snapshot · 2026-12-05</text>
-<text x="24" y="385" font-size="13" fill="#9a9a9f" >Activity shared on my public GitHub profile.</text></svg>
+<text x="456" y="319" font-size="13" fill="#9a9a9f" text-anchor="end">2026-12-05</text></svg>

@@ -115,12 +115,9 @@ export function renderSkyline(snapshot, { compact = false, theme = 'dark' } = {}
   }
   if (compact) content.push(
     text(24, 319, snapshot.days[0].date, 13, t.text), text(456, 319, snapshot.updated, 13, t.text, 'text-anchor="end"'),
-    `<path d="M24 336H456" stroke="${t.line}"/>`,
-    text(24, 363, `Snapshot · ${snapshot.updated}`, 14, t.text),
-    text(24, 385, 'Activity shared on my public GitHub profile.', 13, t.text),
   );
-  else content.push(`<path d="M34 442H966" stroke="${t.line}"/>`, text(34, 470, `Snapshot · ${snapshot.updated}`, 13, t.text), text(34, 490, 'Public profile activity, including private counts when shared on GitHub.', 12, t.text), legend(t, 815, 467));
-  return frame(t, compact ? 406 : 514, `${snapshot.user} contribution skyline`, `${stats.total} contributions. ${stats.active} active days. Longest streak ${stats.longest} days. Snapshot ${snapshot.updated}.`, content, compact ? 480 : 1000);
+  else content.push(`<path d="M34 442H966" stroke="${t.line}"/>`, legend(t, 815, 467));
+  return frame(t, compact ? 344 : 514, `${snapshot.user} contribution skyline`, `${stats.total} contributions. ${stats.active} active days. Longest streak ${stats.longest} days. Snapshot ${snapshot.updated}.`, content, compact ? 480 : 1000);
 }
 async function main() {
   const offline = process.argv.includes('--offline');
