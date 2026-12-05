@@ -82,8 +82,7 @@ export function renderSkyline(snapshot, { compact = false, theme = 'dark' } = {}
     text(24, 103, 'contributions over 365 days', 15, t.text),
   ] : [text(34, 36, 'Contribution skyline', 17, t.title),
     text(34, 80, stats.total.toLocaleString('en-US'), 38, t.big, 'font-weight="650"'), text(34, 103, 'contributions in the past 365 days', 13, t.text),
-    text(960, 36, `@${snapshot.user}`, 13, t.title, 'text-anchor="end"'),
-    text(966, 490, `${snapshot.days[0].date} — ${snapshot.updated}`, 11, t.text, 'text-anchor="end"')];
+    text(960, 36, `@${snapshot.user}`, 13, t.title, 'text-anchor="end"')];
   const stat = (x, value, label) => { content.push(text(x, compact ? 145 : 82, value, compact ? 25 : 27, t.stat, 'font-weight="600"'), text(x, compact ? 168 : 104, label, compact ? 14 : 13, t.text)); };
   stat(compact ? 24 : 510, stats.active, 'active days'); stat(compact ? 180 : 665, `${stats.longest} days`, 'longest streak'); stat(compact ? 340 : 830, stats.busiest.count, 'busiest day');
   if (!compact) content.push(`<path d="M34 130H966" stroke="${t.line}"/>`);
@@ -113,11 +112,9 @@ export function renderSkyline(snapshot, { compact = false, theme = 'dark' } = {}
       lastMonth = month;
     }
   }
-  if (compact) content.push(
-    text(24, 319, snapshot.days[0].date, 13, t.text), text(456, 319, snapshot.updated, 13, t.text, 'text-anchor="end"'),
-  );
-  else content.push(`<path d="M34 442H966" stroke="${t.line}"/>`, legend(t, 815, 467));
-  return frame(t, compact ? 344 : 514, `${snapshot.user} contribution skyline`, `${stats.total} contributions. ${stats.active} active days. Longest streak ${stats.longest} days. Snapshot ${snapshot.updated}.`, content, compact ? 480 : 1000);
+
+  if (!compact) content.push(`<path d="M34 442H966" stroke="${t.line}"/>`, legend(t, 815, 467));
+  return frame(t, compact ? 316 : 514, `${snapshot.user} contribution skyline`, `${stats.total} contributions. ${stats.active} active days. Longest streak ${stats.longest} days. Snapshot ${snapshot.updated}.`, content, compact ? 480 : 1000);
 }
 async function main() {
   const offline = process.argv.includes('--offline');
