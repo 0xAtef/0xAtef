@@ -1,18 +1,8 @@
 {
   "user": "0xAtef",
   "source": "https://github.com/users/0xAtef/contributions",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "days": [
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-08",
       "count": 0,
@@ -1825,7 +1815,17 @@
     },
     {
       "date": "2026-12-05",
-      "count": 6,
+      "count": 23,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "count": 40,
+      "level": 1
+    },
+    {
+      "date": "2026-12-07",
+      "count": 38,
       "level": 1
     }
   ]
